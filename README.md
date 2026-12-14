@@ -10,10 +10,11 @@ I work where AI meets audio. I create and review training data that teaches AI s
 
 | Project | What it does | Mac app | Source & releases |
 | --- | --- | --- | --- |
+| **JermBubble Visualizer** | Nine audio-reactive scenes with ocean waves, kick-driven strands and instrument-reactive lighting. | **[Download v1.4](https://github.com/JermBubble/jermbubble-visualizer/releases/download/v1.4/JermBubble-Visualizer-Mac-v1.4.zip)** | [Repository](https://github.com/JermBubble/jermbubble-visualizer) · [All downloads](https://github.com/JermBubble/jermbubble-visualizer/releases) |
 | **Blind Mix A/B** | Compare WAV/MP3 mixes with LUFS matching, blind labels, and synchronized A/B playback. | **[Download v1.0](https://github.com/JermBubble/blind-mix-ab/releases/download/v1.0/Blind-Mix-AB-Mac-v1.0.zip)** | [Repository](https://github.com/JermBubble/blind-mix-ab) · [All downloads](https://github.com/JermBubble/blind-mix-ab/releases) |
 | **Audio Export Checker** | Inspect WAV/MP3 exports and measure integrated LUFS and true peak. | **[Download v1.2.1](https://github.com/JermBubble/audio-export-checker/releases/download/v1.2.1/Audio-Export-Checker-Mac-v1.2.1.zip)** | [Repository](https://github.com/JermBubble/audio-export-checker) · [All builds](https://github.com/JermBubble/audio-export-checker/releases) |
 
-Both apps support Apple silicon and Intel Macs on macOS 12 or later. Unzip the download and open the app; no Terminal is needed. Audio stays on your Mac. These are early releases, locally signed and not Apple-notarized; see the release notes for scope and testing.
+All three apps support Apple silicon and Intel Macs on macOS 12 or later. Unzip the download and open the app; no Terminal is needed. Audio stays on your Mac. These are early releases, locally signed and not Apple-notarized; see the release notes for scope and testing.
 
 ## What I do
 
@@ -80,9 +81,9 @@ Built with **Swift, AppKit, libebur128, and minimp3**, with AI assistance. Versi
 
 **[Download for Mac](https://github.com/JermBubble/audio-export-checker/releases/download/v1.2.1/Audio-Export-Checker-Mac-v1.2.1.zip)** · [Source code](https://github.com/JermBubble/audio-export-checker) · [All builds](https://github.com/JermBubble/audio-export-checker/releases)
 
-### Next: audio-reactive visualizer
+### [JermBubble Visualizer](https://github.com/JermBubble/jermbubble-visualizer) — v1.4
 
-Planned: import audio and create wave-like motion that responds to its frequencies and energy. This project is not released yet.
+My third native Mac audio app: nine song-reactive scenes with local drag and drop, kick-driven strands, stereo lighting and 1920 × 1080 frame export. Built with Swift, AppKit, Metal, Accelerate, AudioToolbox and minimp3, with AI assistance. Version 1.4 passed 68 audio/core assertions, five integration tests and nine GPU scene checks on Apple silicon. **[Download for Mac](https://github.com/JermBubble/jermbubble-visualizer/releases/download/v1.4/JermBubble-Visualizer-Mac-v1.4.zip)** · [Source code](https://github.com/JermBubble/jermbubble-visualizer) · [Release notes](https://github.com/JermBubble/jermbubble-visualizer/releases/tag/v1.4).
 
 ## Connect
 
