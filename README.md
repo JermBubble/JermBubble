@@ -31,6 +31,18 @@ A lot of people are still uneasy about AI, and I understand why. These systems a
   Search, logic, probability, optimization, machine learning, neural networks, and natural language processing, through 12 Python projects using TensorFlow, scikit-learn, NLTK, and Hugging Face Transformers.
   *Course solutions aren't posted here, in line with CS50's academic honesty policy.*
 
+### Machine Learning Specialization
+
+**Stanford Online & DeepLearning.AI · Coursera · 2026**
+
+Completed all three courses and earned individual course certificates:
+
+- **Supervised Machine Learning: Regression and Classification** — August 28, 2026 · [Certificate](https://coursera.org/verify/LEJSKKCB9NXU)
+- **Advanced Learning Algorithms** — September 11, 2026 · [Certificate](https://coursera.org/verify/TO04SWH8N3N8)
+- **Unsupervised Learning, Recommenders, Reinforcement Learning** — September 17, 2026 · [Certificate](https://coursera.org/verify/2YG7DOZ9OQ22)
+
+Covered supervised learning, neural networks, decision trees, clustering, anomaly detection, recommender systems, and reinforcement learning using **Python, NumPy, scikit-learn, and TensorFlow**.
+
 ## Audio tools
 
 Studio One · Logic Pro · FL Studio · Ardour · Audacity · LMMS
