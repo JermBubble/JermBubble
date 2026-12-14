@@ -27,7 +27,7 @@ A lot of people are still uneasy about AI, and I understand why. These systems a
 
 ## Learning
 
-- **CS50's Introduction to Artificial Intelligence with Python**, Harvard University (certificate, 2026)
+- **CS50's Introduction to Artificial Intelligence with Python**, Harvard University (CS50 Certificate, 2026) · [View certificate](https://cs50.harvard.edu/certificates/44135e7d-9d73-49e2-a363-f7a6fda39613)
   Search, logic, probability, optimization, machine learning, neural networks, and natural language processing, through 12 Python projects using TensorFlow, scikit-learn, NLTK, and Hugging Face Transformers.
   *Course solutions aren't posted here, in line with CS50's academic honesty policy.*
 
