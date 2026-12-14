@@ -4,6 +4,11 @@
 
 I work where AI meets audio. I create and review training data that teaches AI systems about sound and music, and I've been writing, recording, and producing my own music for years.
 
+**Featured project:** [Audio Export Checker](https://github.com/JermBubble/audio-export-checker)
+
+**[Download the Mac app](https://github.com/JermBubble/audio-export-checker/releases/download/v1.2/Audio-Export-Checker-Mac-v1.2.zip)** · [View all builds](https://github.com/JermBubble/audio-export-checker/releases)
+
+
 ## What I do
 
 - **AI evaluation and training data:** I write audio tasks and the rubrics used to grade them, from mixing goals and loudness targets (LUFS, peak ceilings) to clear, observable grading criteria.
@@ -32,7 +37,19 @@ Multi-instrumentalist (guitar, bass, drums, keys/synths, vocals) writing and rec
 
 ## Currently building
 
-Small tools at the intersection of audio and AI evaluation. Coming soon.
+### [Audio Export Checker](https://github.com/JermBubble/audio-export-checker)
+
+A native macOS app for checking music exports, now at **v1.2 (early release)**.
+
+- **Measure masters:** full-file integrated LUFS and maximum true peak (dBTP) for mono and stereo audio.
+- **Inspect WAV and MP3:** duration, sample rate, channels, encoding, and applicable bit depth. MP3 is measured after decoding.
+- **Work locally:** drag and drop a file, track or cancel its scan, and copy the report. Audio is never modified or uploaded.
+
+Built with **Swift, AppKit, libebur128, and minimp3**, with AI assistance. Validation includes **53 automated tests** plus a native cancellation check; interface testing continues.
+
+**[Download v1.2 for Mac (.zip)](https://github.com/JermBubble/audio-export-checker/releases/download/v1.2/Audio-Export-Checker-Mac-v1.2.zip)** · [Source code](https://github.com/JermBubble/audio-export-checker) · [Release notes and all builds](https://github.com/JermBubble/audio-export-checker/releases)
+
+[Earlier v1.1 WAV inspector (.zip)](https://github.com/JermBubble/audio-export-checker/releases/download/v1.1/Audio-Export-Checker-Mac-v1.1.zip)
 
 ## Connect
 
